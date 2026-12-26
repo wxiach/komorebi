@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <defs>
+    <clipPath id="medallion">
+      <circle cx="64" cy="64" r="46.5"/>
+    </clipPath>
+    <linearGradient id="duskSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8A7CA6"/>
+      <stop offset="44%" stop-color="#E79B68"/>
+      <stop offset="78%" stop-color="#F7CF8A"/>
+      <stop offset="100%" stop-color="#FAF4E7"/>
+    </linearGradient>
+    <linearGradient id="duskRiver" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7E97A8"/>
+      <stop offset="55%" stop-color="#E6B682"/>
+      <stop offset="100%" stop-color="#F4D7A6"/>
+    </linearGradient>
+    <linearGradient id="duskBank" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#90A45A"/>
+      <stop offset="100%" stop-color="#4B6644"/>
+    </linearGradient>
+  </defs>
+  <circle cx="64" cy="64" r="50" fill="#FAF4E7" stroke="#A85028" stroke-width="3.4"/>
+  <g clip-path="url(#medallion)">
+    <rect x="14" y="14" width="100" height="100" fill="url(#duskSky)"/>
+    <path d="M56,56 C55,46 64,41 71,43 C74,33 87,30 94,39 C100,37 109,43 107,52 C111,53 113,57 110,60 L56,60 Z" fill="#FFF2D6" opacity="0.95"/>
+    <path d="M58,60 C68,54 84,53 96,55 C103,54 108,56 110,60 Z" fill="#D98B63" opacity="0.48"/>
+    <path d="M14,72 Q40,56 64,65 Q88,54 114,64 L114,114 L14,114 Z" fill="#6F7D8A" opacity="0.72"/>
+    <path d="M54,74 Q82,68 114,71 L114,88 L54,88 Z" fill="#B6B868"/>
+    <path d="M52,78 Q78,80 114,84 L114,114 L46,114 Q52,96 52,78 Z" fill="url(#duskRiver)"/>
+    <path d="M68,90 H96 M74,98 H104 M64,105 H92" stroke="#FFF4D8" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
+    <path d="M14,76 Q46,74 62,88 Q54,102 44,114 L14,114 Z" fill="url(#duskBank)"/>
+    <path d="M46,56 C46,48 53,46 53,38 C53,32 58,28 62,24" stroke="#FFF6E5" stroke-width="2.4" stroke-linecap="round" opacity="0.82"/>
+    <g transform="translate(21, 56)">
+      <rect x="23" y="0" width="3.2" height="8" rx="1" fill="#5A4638"/>
+      <rect x="6" y="13" width="34" height="17" fill="#F2E4CC" stroke="#3D2D22" stroke-width="1.4"/>
+      <line x1="16" y1="13" x2="16" y2="30" stroke="#6B4C35" stroke-width="1.4"/>
+      <rect x="17" y="15" width="16" height="14" fill="#F7BE63" stroke="#6B4C35" stroke-width="1.1"/>
+      <path d="M25,15 V29 M17,22 H33" stroke="#8C5B32" stroke-width="0.9" opacity="0.75"/>
+      <ellipse cx="37.5" cy="18.5" rx="2.6" ry="3.3" fill="#FFD37A" stroke="#A85028" stroke-width="0.9"/>
+      <rect x="4" y="28" width="38" height="3.2" fill="#8C6242" stroke="#3D2D22" stroke-width="0.9"/>
+      <path d="M2,15 L14,5 L44,14 L42,16.5 L4,16.5 Z" fill="#6E584B" stroke="#33261E" stroke-width="1.4" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <circle cx="64" cy="64" r="46.5" stroke="#F4E7D3" stroke-width="1.8"/>
+  <path d="M64,112 C54,111 47,106 45,99 C53,99 60,103 64,109 C68,103 75,99 83,99 C81,106 74,111 64,112 Z" fill="#A85028" stroke="#FAF4E7" stroke-width="1.5" stroke-linejoin="round"/>
+</svg>

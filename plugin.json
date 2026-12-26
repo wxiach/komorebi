@@ -1,0 +1,13 @@
+{
+  "name": "komorebi",
+  "displayName": "Komorebi",
+  "description": "An Antigravity theme of a riverside cottage at dusk and starry night.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Soren Wei",
+    "url": "https://github.com/wxiach"
+  },
+  "homepage": "https://github.com/wxiach/komorebi",
+  "repository": "https://github.com/wxiach/komorebi",
+  "logo": "assets/logo.svg"
+}
